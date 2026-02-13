@@ -1,0 +1,10 @@
+rag-resume/
+│
+├── agents/
+│   ├── rag_agent.py
+│   └── website_agent.py
+│
+├── ingest_resume.py
+├── graph_app.py
+├── resume.pdf
+├── venv/
